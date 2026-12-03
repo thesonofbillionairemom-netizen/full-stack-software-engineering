@@ -4,7 +4,7 @@ A learning repository documenting my progress through the Full Stack Software En
 
 ## About Me
 
-- **Name:** Amiir Abdi
+- **Name:** Abdiwali Abdi
 - **Location:** Garissa, Kenya
 - **GitHub:** [@thesonofbillionairemom-netizen](https://github.com/thesonofbillionairemom-netizen)
 
@@ -43,6 +43,6 @@ full-stack-software-engineering/
 
 ## Author
 
-**Amiir Abdi**
+**Abdiwali(Amiir) Abdi**
 
 [GitHub Profile](https://github.com/thesonofbillionairemom-netizen)
